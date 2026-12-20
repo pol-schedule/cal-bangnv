@@ -29,36 +29,41 @@ section{padding:60px 0}
 <body>
 
 <style>
-.hero{background:linear-gradient(#2a8fe0,#5fd3ea);padding:30px 0 0;overflow:hidden}
+.hero{position:relative;overflow:hidden;color:#fff;background:#2a8fe0}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(rgba(10,70,140,.6),rgba(10,70,140,.1) 45%,rgba(6,63,99,.0) 65%,rgba(6,63,99,.55))}
+.hero .in{position:relative;padding:28px 20px 30px;max-width:760px;margin:0 auto}
 .badge{display:inline-block;background:var(--hib);color:#fff;padding:6px 18px;border-radius:999px;font-size:16px;transform:rotate(-3deg);box-shadow:0 4px 0 #c9284a}
-.grp{color:#fff;margin:16px 0 2px;font-size:15px;font-weight:900}
-.grp b{font-size:20px;border-bottom:3px solid var(--sun)}
-.hero h1{font-size:clamp(52px,15vw,92px);color:#fff;text-shadow:0 5px 0 var(--deep);line-height:1.1;margin-top:6px}
-.gift{position:relative;margin-top:22px;background:#fff;border:3px solid var(--deep);border-radius:18px;padding:36px 22px 16px;box-shadow:6px 6px 0 var(--deep);display:inline-block;min-width:200px;text-align:center}
-.gift .when{font-weight:900;font-size:15px;color:var(--mute)}
-.gift .num{font-family:"Dela Gothic One",sans-serif;color:var(--deep);font-size:clamp(34px,10vw,52px);line-height:1.1}
+.grp{margin:16px 0 0;font-size:15px;font-weight:900;text-shadow:0 2px 6px rgba(0,0,0,.35)}
+.grp b{font-size:19px;border-bottom:3px solid var(--sun)}
+.aim{display:block;font-family:"Yusei Magic",sans-serif;color:#ffe14d;font-size:clamp(34px,10vw,60px);transform:rotate(-5deg);margin:22px 0 -6px;text-shadow:0 3px 0 var(--deep)}
+.hero h1{font-size:clamp(96px,30vw,190px);line-height:1;text-shadow:0 6px 0 var(--hib),0 12px 0 var(--deep);white-space:nowrap}
+.gift{position:relative;margin:clamp(70px,24vw,180px) 0 0;background:#fff;color:var(--ink);border:3px solid var(--deep);border-radius:20px;box-shadow:6px 6px 0 var(--deep);display:flex;align-items:center;justify-content:space-around;gap:10px;padding:22px 12px 16px;text-align:center}
+.gift .when{font-weight:900;font-size:14px;color:var(--mute)}
+.gift .num{font-family:"Dela Gothic One",sans-serif;color:var(--deep);font-size:clamp(34px,10vw,54px);line-height:1.1}
 .gift .num small{font-size:.5em}
-.gift .trip{font-family:"Mochiy Pop One",sans-serif;font-size:clamp(20px,5.6vw,28px);color:var(--sea)}
-.gift .pre{position:absolute;right:-40px;top:-20px;background:var(--hib);color:#fff;font-family:"Yusei Magic",sans-serif;font-size:19px;padding:8px 14px;border-radius:999px;transform:rotate(8deg);box-shadow:0 3px 0 #c9284a}
-.scene{display:block;width:100%;height:auto;margin-top:28px;aspect-ratio:2/1;object-fit:cover}
+.gift .trip{font-family:"Mochiy Pop One",sans-serif;font-size:clamp(22px,6.4vw,34px);color:var(--sea);line-height:1.3}
+.gift .trip small{display:block;font-family:"Yusei Magic",sans-serif;color:var(--hib);font-size:.62em}
+.gift .pre{position:absolute;right:-6px;top:-20px;background:var(--hib);color:#fff;font-family:"Yusei Magic",sans-serif;font-size:18px;padding:6px 14px;border-radius:999px;transform:rotate(6deg);box-shadow:0 3px 0 #c9284a}
 .cd{background:var(--deep);color:#fff;text-align:center;padding:14px 20px;font-weight:900}
 .cd span{font-family:"Dela Gothic One",sans-serif;color:var(--sun);font-size:34px;margin:0 6px;line-height:1}
 </style>
 <header class="hero">
-  <div class="w">
+  <img class="bg" src="hero.jpg" alt="エメラルドグリーンに輝く沖縄の海" width="1400" height="700">
+  <div class="shade"></div>
+  <div class="in">
     <span class="badge pop">記念すべき第1回！</span>
     <p class="grp"><b>小嶋祥子グループ</b>　<span class="nb">初のキャンペーン</span></p>
-    <h1><span class="nb">沖縄へ、</span><br><span class="nb">行こう。</span></h1>
+    <span class="aim">めざせ、</span>
+    <h1>沖縄！</h1>
     <div class="gift">
       <span class="pre">プレゼント！</span>
-      <div class="when">2027年5月</div>
-      <div class="num">2<small>泊</small>3<small>日</small></div>
-      <div class="trip">沖縄旅行</div>
+      <div><div class="when">2027年5月</div><div class="num">2<small>泊</small>3<small>日</small></div></div>
+      <div class="trip"><small>みんなで行く</small>沖縄旅行</div>
     </div>
   </div>
-  <img class="scene" src="hero.jpg" alt="シーサーとエメラルドグリーンに輝く沖縄の海" width="1400" height="700">
-  <div class="cd" id="cd">キャンペーン開催中！</div>
 </header>
+<div class="cd" id="cd">キャンペーン開催中！</div>
 
 <style>
 .what{text-align:center}
