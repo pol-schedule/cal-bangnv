@@ -33,7 +33,7 @@ section{padding:60px 0}
 .hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(rgba(10,70,140,.6),rgba(10,70,140,.1) 45%,rgba(6,63,99,.0) 65%,rgba(6,63,99,.55))}
 .hero .in{position:relative;padding:28px 20px 30px;max-width:760px;margin:0 auto}
-.badge{display:inline-block;background:var(--hib);color:#fff;padding:6px 18px;border-radius:999px;font-size:16px;transform:rotate(-3deg);box-shadow:0 4px 0 #c9284a}
+.badge{display:inline-block;background:var(--hib);color:#fff;padding:6px 18px;border-radius:999px;font-size:clamp(13px,3.8vw,16px);transform:rotate(-3deg);box-shadow:0 4px 0 #c9284a}
 .grp{margin:16px 0 0;font-size:15px;font-weight:900;text-shadow:0 2px 6px rgba(0,0,0,.35)}
 .grp b{font-size:19px;border-bottom:3px solid var(--sun)}
 .aim{display:block;font-family:"Yusei Magic",sans-serif;color:#ffe14d;font-size:clamp(34px,10vw,60px);transform:rotate(-5deg);margin:22px 0 -6px;text-shadow:0 3px 0 var(--deep)}
@@ -52,8 +52,8 @@ section{padding:60px 0}
   <img class="bg" src="hero.jpg" alt="エメラルドグリーンに輝く沖縄の海" width="1400" height="700">
   <div class="shade"></div>
   <div class="in">
-    <span class="badge pop">記念すべき第1回！</span>
-    <p class="grp"><b>小嶋祥子グループ</b>　<span class="nb">初のキャンペーン</span></p>
+    <span class="badge pop">ニナファーム20周年に向けた特別企画</span>
+    <p class="grp"><b>小嶋祥子グループ</b>　<span class="nb">限定キャンペーン</span></p>
     <span class="aim">めざせ、</span>
     <h1>沖縄！</h1>
     <div class="gift">
@@ -173,9 +173,9 @@ section{padding:60px 0}
 </div></section>
 
 <style>
-.free{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
-.free div{background:#fff;border:3px solid var(--deep);border-radius:14px;padding:14px 6px;text-align:center;font-family:"Mochiy Pop One",sans-serif;font-size:17px;color:var(--deep);line-height:1.4}
-.free small{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:12px;color:var(--hib);margin-bottom:4px}
+.free{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:22px}
+.free div{display:flex;align-items:baseline;justify-content:center;gap:10px;background:#fff;border:3px solid var(--deep);border-radius:14px;padding:12px 10px;font-family:"Mochiy Pop One",sans-serif;font-size:20px;color:var(--deep);line-height:1.4}
+.free small{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:13px;color:var(--hib)}
 .ph{display:block;width:100%;height:auto;border-radius:18px;margin-top:22px;box-shadow:6px 6px 0 var(--sea)}
 .zero{text-align:center;margin-top:22px;font-weight:900;font-size:17px}
 .zero b{font-family:"Dela Gothic One",sans-serif;font-weight:400;color:var(--hib);font-size:44px;margin:0 4px}
@@ -187,10 +187,9 @@ section{padding:60px 0}
   <div class="free">
     <div><small>行き帰りの</small>旅費・交通費</div>
     <div><small>2泊分の</small>宿泊代</div>
-    <div><small>みんなで行動する時の</small>ご飯代</div>
-    <div><small>みんなで行動する時の</small>現地の移動費</div>
+    <div><small>現地での</small>移動費</div>
   </div>
-  <p class="note"><span class="nb">※お土産や、自由行動中の</span><span class="nb">食事・お買い物は各自のご負担です。</span><span class="nb">日程・行程は決まり次第ご案内します。</span></p>
+  <p class="note">※<span class="nb">日程・行程は決まり次第ご案内します。</span></p>
 </div></section>
 
 <section style="padding-top:0"><div class="w">
@@ -209,8 +208,8 @@ footer{background:#fff;color:var(--mute);text-align:center;font-size:13px;paddin
 footer img{display:block;margin:0 auto 12px;height:64px;width:auto}
 </style>
 <section class="cta"><div class="w">
-  <h2><span class="nb">最初の沖縄に</span><br><span class="nb">行くのは、あなた。</span></h2>
-  <p class="sub"><span class="nb">グループ初めてのキャンペーン。</span><br><span class="nb">みんなで一緒に、</span><span class="nb">5月の海を見に行こう。</span></p>
+  <h2><span class="nb">5月の沖縄に</span><br><span class="nb">行くのは、あなた。</span></h2>
+  <p class="sub"><span class="nb">ニナファーム20周年に向けた特別企画。</span><br><span class="nb">みんなで一緒に、</span><span class="nb">5月の海を見に行こう。</span></p>
   <div class="box">
     <span class="hand">まずは今日、アップラインと</span>
     <strong>自分の目標タイトルを<br>確認しよう</strong>
